@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ClipForge</title>
-<meta name="description" content="ClipForge is a desktop app that turns long videos into short clips.">
+<meta name="description" content="ClipForge is a desktop application that turns long videos into short clips and uploads approved clips to YouTube.">
 <style>
   :root { --ink: #1d2733; --soft: #55606d; --line: #d9dee4; --mark: #2f6f5e; --page: #fbfcfd; }
   @media (prefers-color-scheme: dark) {
@@ -22,16 +22,27 @@
   a { color: var(--mark); }
   a:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
   .lead { font-size: 1.1rem; }
+  table { width: 100%; border-collapse: collapse; margin: .5rem 0 1rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; }
+  nav { margin: 0 0 2rem; color: var(--soft); }
+  nav a { margin-right: 1rem; }
+  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  code { font-size: .92em; }
 </style>
 </head>
 <body>
 <main>
+<nav aria-label="Site"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></nav>
 <h1>ClipForge</h1>
-<p class="updated">A desktop app for making short clips</p>
-<p class="lead">ClipForge turns long videos into short, vertical clips on your own computer. When an admin approves a clip, ClipForge can upload it to the admin's own YouTube channel.</p>
-<p>Everything runs on the computer where ClipForge is installed. Your videos, clips and YouTube sign-in are not sent to the developer.</p>
-<h2>Privacy</h2>
-<p>Read how ClipForge handles your data and your YouTube sign-in in the <a href="privacy.html">ClipForge privacy policy</a>.</p>
+<p class="updated">A desktop application for making and publishing short videos</p>
+<p class="lead">ClipForge turns long videos into short, vertical clips on your own computer. It finds the strongest moments, frames the speaker, and prepares each clip with a title and description.</p>
+<h2>Publishing to YouTube</h2>
+<p>An administrator can connect one or more of their own YouTube channels. ClipForge then uploads clips that the administrator approves, using YouTube API Services with the single permission to upload videos. Nothing is published without approval, and team members cannot see sign-in details.</p>
+<h2>Your data stays with you</h2>
+<p>ClipForge runs entirely on the computer where it is installed. Videos, clips, accounts and YouTube sign-ins are stored there, encrypted where they are sensitive, and are not sent to the developer.</p>
+<h2>Policies</h2>
+<p>Read the <a href="privacy.html">ClipForge privacy policy</a> and the <a href="terms.html">ClipForge terms of service</a>. By connecting a YouTube channel you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 </main>
 </body>
 </html>
